@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link id="stl" rel="stylesheet" href="green.css" />
+    <title>Mousaab</title>
+
+    <style></style>
+  </head>
+
+  <body>
+    <button class="change-theme" id="themeChange">O</button>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+      <div class="logo">Portfolio</div>
+
+      <div class="nav-links">
+        <a href="#about">ABOUT</a>
+        <a href="#education">EDUCATION</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+
+      <a href="#projects" class="menu-button">EXPLORE</a>
+    </nav>
+
+    <!-- HERO -->
+
+    <header class="hero">
+      <div class="hero-content">
+      
+
+        <div class="status">[ SYSTEM ONLINE ]</div>
+
+        <h1>
+          HELLO, I'M<br />
+          <span>Mousaab Amrouche</span>
+        </h1>
+
+        <p class="subtitle">
+          Full-stack developer and Computer Science PhD candidate, building
+          web applications, backend services and AI-powered systems.
+        </p>
+
+        <div class="buttons">
+          <a href="#projects" class="btn primary"> VIEW PROJECTS → </a>
+          <a href="#contact" class="btn"> CONTACT ME </a>
+          <!-- <a href="cv.pdf" class="btn" download> DOWNLOAD CV ↓ </a> -->
+        </div>
+      </div>
+    </header>
+
+    <!-- ABOUT -->
+    <canvas id="matrixRain"></canvas>
+
+    <section id="about">
+      <h2 class="section-title">ABOUT_ME</h2>
+
+      <p class="about-text">
+        I'm a full-stack developer based in Oran, Algeria, and a PhD candidate
+        in Computer Science at the University of Oran 1, working in
+        distributed, parallel and embedded computing. My experience covers
+        REST APIs, database-backed web applications and Retrieval-Augmented
+        Generation (RAG) systems.
+      </p>
+
+      <div class="terminal-box">
+        <span>C:\USER\PROFILE&gt;</span> whoami<br />
+        Full-Stack Developer / PhD Candidate<br />
+        <span>C:\USER\PROFILE&gt;</span> status<br />
+        Available for opportunities<span class="cursor"></span>
+      </div>
+    </section>
+
+    <!-- EDUCATION & EXPERIENCE -->
+
+    <section id="education">
+      <h2 class="section-title">EDUCATION_&amp;_EXPERIENCE</h2>
+
+      <div class="terminal-box">
+        <span>Backend Developer</span><br />
+        12/2023 – 04/2024
+        <ul>
+          <li>Engineered backend services for an AI-powered RAG system for context-aware question answering.</li>
+          <li>Automated document parsing, chunking, embedding and indexing pipelines.</li>
+          <li>Developed retrieval workflows over large document collections.</li>
+          <li>Integrated vector search and LLM inference to produce grounded responses.</li>
+        </ul>
+      </div>
+
+      <div class="terminal-box">
+        <span>Teaching Assistant, C &amp; Data Structures</span><br />
+        University of Oran 1 | 10/2025 – 06/2026
+        <ul>
+          <li>Led labs, graded work and tutored students in C and fundamental data structures.</li>
+        </ul>
+      </div>
+
+      <div class="terminal-box">
+        <span>PhD in Computer Science</span><br />
+        University of Oran 1 | 2022 – Present
+        <ul>
+          <li>Distributed, parallel and embedded computing.</li>
+        </ul>
+      </div>
+
+      <div class="terminal-box">
+        <span>Master's in Computer Science</span><br />
+        Algorithms &amp; Software Engineering
+      </div>
+
+      <div class="terminal-box">
+        <span>Bachelor's in Computer Science</span>
+      </div>
+
+      <div class="terminal-box">
+        <span>Certification</span><br />
+        NVIDIA: Fundamentals of Deep Learning
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+      <h2 class="section-title">TECH_STACK</h2>
+
+      <div class="skills">
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">C</div>
+        <div class="skill">C++</div>
+        <div class="skill">Java</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">React</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">Express</div>
+        <div class="skill">Django</div>
+        <div class="skill">REST APIs</div>
+        <div class="skill">Socket.IO</div>
+        <div class="skill">JWT</div>
+        <div class="skill">PostgreSQL</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">SQLite</div>
+        <div class="skill">Git</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">Linux</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+      <h2 class="section-title">PROJECTS</h2>
+
+      <div class="projects">
+        <div class="project">
+          <div class="project-icon">[E-Commerce Website]</div>
+          <p>
+            A full-stack online store featuring user authentication, product browsing and a shopping cart.
+          </p>
+          <p><strong>Stack:</strong> React, Node.js, Express, MySQL</p>
+          <a href="https://github.com/cbonzaku" target="_blank"> VIEW PROJECT → </a>
+        </div>
+
+        <div class="project">
+          <div class="project-icon">[E-Commerce API]</div>
+          <p>
+            A REST API backend for an online store, using JWT authentication and role-based access to protect user and admin routes.
+          </p>
+          <p><strong>Stack:</strong> Node.js, Express, MySQL, JWT</p>
+          <a href="https://github.com/cbonzaku" target="_blank"> VIEW PROJECT → </a>
+        </div>
+
+        <div class="project">
+          <div class="project-icon">[Satellite Image Processing]</div>
+          <p>
+            A desktop application that reduces noise in satellite images through a denoising pipeline, with a graphical interface for processing and visualizing results.
+          </p>
+          <p><strong>Stack:</strong> Python, PyQt5</p>
+          <a href="https://github.com/cbonzaku/image-denoising" target="_blank"> VIEW PROJECT → </a>
+        </div>
+
+        <div class="project">
+          <div class="project-icon">[Real-Time Messaging Platform]</div>
+          <p>
+            A messaging backend that delivers messages in real time and stores them persistently in a relational database.
+          </p>
+          <p><strong>Stack:</strong> Node.js, Socket.IO, MySQL</p>
+        </div>
+
+        <div class="project">
+          <div class="project-icon">[Online Examination Platform]</div>
+          <p>
+            A full-stack web platform for running quizzes and examinations online.
+          </p>
+          <p><strong>Stack:</strong> Node.js, Express.js, HTML, CSS</p>
+        </div>
+
+      
+
+        <div class="project">
+          <figure class="os-window">
+            <figcaption>tetris.exe</figcaption>
+            <div class="os-screen">
+              <img src="1744284280-tetris-mobile.avif" alt="Tetris game screenshot" />
+            </div>
+          </figure>
+
+          <div class="project-icon">[Tetris Game]</div>
+          <p>
+            A classic browser-based Tetris game with keyboard controls, block rotation, collision detection, score tracking and line clearing.
+          </p>
+          <p><strong>Stack:</strong> JavaScript, HTML, CSS</p>
+          <a href="https://cbonzaku.github.io/tetris-JavaScript-/" target="_blank"> VIEW PROJECT → </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="contact">
+      <h2 class="section-title">GET_IN_TOUCH</h2>
+
+      <p>
+        Have an interesting project or opportunity?<br />
+        Let's build something together.
+      </p>
+
+      <div class="buttons">
+        <a href="https://github.com/cbonzaku" target="_blank" class="btn">
+          GITHUB ↗
+        </a>
+
+        <a href="mailto:amrouchemousaab@gmail.com" class="btn">EMAIL ✉</a>
+
+        <a
+          href="https://www.linkedin.com/in/mousaab-amrouche-b8ba76206/"
+          target="_blank"
+          class="btn"
+        >
+          LINKEDIN ↗
+        </a>
+      </div>
+    </section>
+
+    <footer>© 2026 Mousaab Amrouche</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
